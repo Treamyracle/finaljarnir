@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller
+	Uri="file:///C:/Users/tream/Videos/jarnir/BleWifiDirectSample_x64.appinstaller"
+	Version="1.0.4.0" xmlns="http://schemas.microsoft.com/appx/appinstaller/2017/2">
+	<MainPackage
+		Name="c4b41827-6e31-4daa-8c61-fa2ce1a7c883"
+		Version="1.0.4.0"
+		Publisher="CN=tream"
+		Uri="file:///C:/Users/tream/Videos/jarnir/BleWifiDirectSample_1.0.4.0_x64_Debug_Test/BleWifiDirectSample_1.0.4.0_x64_Debug.msix"
+		ProcessorArchitecture="x64" />
+	<Dependencies>
+		<Package
+			Name="Microsoft.WindowsAppRuntime.1.8"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="x64"
+			Uri="file:///C:/Users/tream/Videos/jarnir/BleWifiDirectSample_1.0.4.0_x64_Debug_Test/Dependencies/x64/Microsoft.WindowsAppRuntime.1.8.msix"
+			Version="8000.675.1142.0" />
+	</Dependencies>
+	<UpdateSettings>
+		<OnLaunch
+			HoursBetweenUpdateChecks="0" />
+	</UpdateSettings>
+</AppInstaller>

@@ -1,0 +1,1 @@
+C:\Users\tream\source\repos\BleWifiDirectSample\BleWifiDirectSample\AppPackages\BleWifiDirectSample_1.0.4.0_x64_Debug_Test\BleWifiDirectSample_1.0.4.0_x64_Debug.msix

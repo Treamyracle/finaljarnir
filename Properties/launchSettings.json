@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BleWifiDirectSample (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "BleWifiDirectSample (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

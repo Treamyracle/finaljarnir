@@ -1,0 +1,1 @@
+C:\Users\tream\source\repos\BleWifiDirectSample\BleWifiDirectSample\BleWifiDirectSample.csproj;x64
